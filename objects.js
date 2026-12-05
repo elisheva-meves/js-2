@@ -11,12 +11,12 @@ console.log('שם הספר:${book.title},');
 inStock: true;
 book.price=65;
 
-const book = {
-  title: "מבוך הבדולח",
-  author: "מיה קינן",
-  pages: 320,
-  price: 55
-};
+// const book2 = {
+//   title: "מבוך הבדולח",
+//   author: "מיה קינן",
+//   pages: 320,
+//   price: 55
+// };
 
 function bookCard(b) {
   return `
