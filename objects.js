@@ -4,11 +4,10 @@ price:80,
 pages:650,
 author:"יונה ספיר",
 title:"גיבור מלחמה",
-
+inStock: true,
 }
 
 console.log('שם הספר:${book.title},');
-inStock: true;
 book.price=65;
 
 // const book2 = {
